@@ -39,7 +39,7 @@ function Location() {
               src={mapsUrl}
               title="Lieu de la soirée"
               width="100%"
-              height="450"
+              height="451"
               style={{ border: 0 }}
               loading="lazy"
               allowFullScreen

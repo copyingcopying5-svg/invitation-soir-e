@@ -65,7 +65,7 @@ function Countdown() {
 
   const items = [
     {
-      label:"Jours",
+      label:"Jour",
       value:time.days
     },
     {

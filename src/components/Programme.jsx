@@ -19,7 +19,7 @@ function Location() {
     {
       type: "Soirée",
       title: "Chapiteau",
-      address: "Av. Likasi, C. Lubumbashi, Ville de Lubumbashi",
+      address: "Av. Munua, C. Annexe, Ville de Lubumbashi",
       theme: "Terracota",
       mapsUrl:
         "https://www.google.com/maps/search/?api=1&query=2+croisement+avenues+Munua+Dikuku+Golf+Meteo+Faustin+Lubumbashi",

@@ -46,7 +46,7 @@ function InvitationIntro({ guestName = "Cher invité", onOpen }) {
             transition={{ duration: 1 }}
             className="relative z-10 w-[90%] max-w-xl"
           >
-            <div className="relative bg-[#E8B09A] rounded-t-[180px] rounded-b-2xl px-6 sm:px-12 pt-16 pb-12 text-center shadow-2xl overflow-hidden">
+            <div className="relative bg-[#FFFFFF] rounded-t-[180px] rounded-b-2xl px-6 sm:px-12 pt-16 pb-12 text-center shadow-2xl overflow-hidden">
 
               {/* CADRE INTÉRIEUR */}
               <div className="absolute inset-3 border border-[#9A4933]/50 rounded-t-[170px] rounded-b-xl pointer-events-none" />

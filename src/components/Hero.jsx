@@ -1,7 +1,6 @@
 
 import { motion } from "framer-motion";
 import img1 from "../assets/img_1.jpg";
-import RoseDecoration from "./RoseDecoration";
 
 function Hero() {
   return (

@@ -4,7 +4,7 @@ import QRCode from "qrcode";
 import jsPDF from "jspdf";
 
 import { supabase } from "../lib/supabase";
-import invitationModel from "../assets/invitation-model.jpg";
+import invitationModel from "../assets/invitation-model1.jpg";
 
 function QRCodeSection() {
   const [guest, setGuest] = useState(null);

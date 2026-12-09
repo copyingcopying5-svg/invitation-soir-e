@@ -106,7 +106,7 @@ function InvitationMessage() {
               font-light
             "
           >
-            C'est avec une immense joie que nous vous annonçons notre union et souhaitons partager avec vous l'un des plus beaux moments de notre vie. Votre présence à nos côtés rendra cette journée encore plus spéciale et restera un précieux souvenir dans nos cœurs.
+            C'est avec une immense joie que nous vous annonçons notre union et souhaitons partager avec vous l'un des plus beaux moments de notre vie. Votre présence à nos côtés rendra cette journée encore plus spéciale.
             Nous serions ravis de vous accueillir pour célébrer ensemble l'amour, le bonheur et le début de cette merveilleuse aventure à deux. Votre présence sera pour nous le plus beau des cadeaux.
           </p>
 
