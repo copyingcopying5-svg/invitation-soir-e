@@ -5,6 +5,7 @@ import jsPDF from "jspdf";
 
 import { supabase } from "../lib/supabase";
 import invitationModel from "../assets/invitation-model1.jpg";
+import RoseDecoration from "./RoseDecoration";
 
 function QRCodeSection() {
   const [guest, setGuest] = useState(null);
