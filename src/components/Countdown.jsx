@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 function Countdown() {
 
-  const targetDate = new Date("October 24, 2026 18:00:00").getTime();
+  const targetDate = new Date("December 19, 2026 18:00:00").getTime();
 
 
   const calculateTime = () => {

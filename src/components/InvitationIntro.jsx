@@ -17,27 +17,27 @@ function InvitationIntro({ guestName = "Cher invité", onOpen }) {
           initial={{ opacity: 1 }}
           exit={{ opacity: 0, scale: 1.03 }}
           transition={{ duration: 0.8 }}
-          className="fixed inset-0 z-[100] overflow-hidden flex items-center justify-center bg-[#0F4C3A]"
+          className="fixed inset-0 z-[100] overflow-hidden flex items-center justify-center bg-[#713522]"
         >
-          {/* FOND */}
-          <div className="absolute inset-0 bg-gradient-to-br from-[#0B382D] via-[#155744] to-[#092E25]" />
+          {/* FOND TERRACOTTA */}
+          <div className="absolute inset-0 bg-gradient-to-br from-[#713522] via-[#A64F37] to-[#54291F]" />
 
-          {/* HALOS DÉCORATIFS */}
-          <div className="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-[#C66B4E]/20 blur-3xl" />
-          <div className="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-[#C66B4E]/20 blur-3xl" />
+          {/* HALOS LUMINEUX */}
+          <div className="absolute -top-32 -left-32 w-96 h-96 rounded-full bg-[#E6A087]/20 blur-3xl" />
+          <div className="absolute -bottom-32 -right-32 w-96 h-96 rounded-full bg-[#D8896D]/25 blur-3xl" />
 
           {/* FORMES BOTANIQUES */}
-          <div className="absolute top-0 left-0 text-[#C66B4E]/30 text-[150px] sm:text-[220px] leading-none rotate-45 pointer-events-none">
+          <div className="absolute top-0 left-0 text-[#E6A087]/30 text-[150px] sm:text-[220px] leading-none rotate-45 pointer-events-none">
             ❧
           </div>
 
-          <div className="absolute bottom-0 right-0 text-[#C66B4E]/30 text-[150px] sm:text-[220px] leading-none -rotate-45 pointer-events-none">
+          <div className="absolute bottom-0 right-0 text-[#E6A087]/30 text-[150px] sm:text-[220px] leading-none -rotate-45 pointer-events-none">
             ❧
           </div>
 
-          {/* PETITS DÉTAILS */}
-          <div className="absolute top-[15%] right-[12%] w-3 h-3 rounded-full bg-[#D99A7D]" />
-          <div className="absolute bottom-[18%] left-[12%] w-2 h-2 rounded-full bg-[#D99A7D]" />
+          {/* DÉTAILS DÉCORATIFS */}
+          <div className="absolute top-[15%] right-[12%] w-3 h-3 rounded-full bg-[#E6A087]" />
+          <div className="absolute bottom-[18%] left-[12%] w-2 h-2 rounded-full bg-[#D8896D]" />
 
           {/* CARTE PRINCIPALE */}
           <motion.div
@@ -46,13 +46,13 @@ function InvitationIntro({ guestName = "Cher invité", onOpen }) {
             transition={{ duration: 1 }}
             className="relative z-10 w-[90%] max-w-xl"
           >
-            <div className="relative bg-[#F5EFE5] rounded-t-[180px] rounded-b-2xl px-6 sm:px-12 pt-16 pb-12 text-center shadow-2xl overflow-hidden">
+            <div className="relative bg-[#E8B09A] rounded-t-[180px] rounded-b-2xl px-6 sm:px-12 pt-16 pb-12 text-center shadow-2xl overflow-hidden">
 
               {/* CADRE INTÉRIEUR */}
-              <div className="absolute inset-3 border border-[#C66B4E]/50 rounded-t-[170px] rounded-b-xl pointer-events-none" />
+              <div className="absolute inset-3 border border-[#9A4933]/50 rounded-t-[170px] rounded-b-xl pointer-events-none" />
 
-              {/* MOTIF SUPÉRIEUR */}
-              <div className="relative text-[#C66B4E] text-4xl mb-5">
+              {/* ORNEMENT SUPÉRIEUR */}
+              <div className="relative text-[#9A4933] text-4xl mb-5">
                 ❧
               </div>
 
@@ -61,7 +61,7 @@ function InvitationIntro({ guestName = "Cher invité", onOpen }) {
                 initial={{ opacity: 0, y: 15 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.3 }}
-                className="relative font-['Poppins'] text-[#0F4C3A] uppercase tracking-[4px] text-[10px] sm:text-xs mb-5"
+                className="relative font-['Poppins'] text-[#713522] uppercase tracking-[4px] text-[10px] sm:text-xs mb-5"
               >
                 Une invitation particulière
               </motion.p>
@@ -71,16 +71,16 @@ function InvitationIntro({ guestName = "Cher invité", onOpen }) {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.5 }}
-                className="relative font-['Cormorant_Garamond'] text-5xl sm:text-7xl font-semibold text-[#0F4C3A] leading-none"
+                className="relative font-['Cormorant_Garamond'] text-5xl sm:text-7xl font-semibold text-[#713522] leading-none"
               >
-                GAEL
+                JAMES
               </motion.h1>
 
               <motion.div
                 initial={{ opacity: 0 }}
                 animate={{ opacity: 1 }}
                 transition={{ delay: 0.7 }}
-                className="font-serif italic text-[#C66B4E] text-4xl sm:text-5xl my-2"
+                className="font-serif italic text-[#A64F37] text-4xl sm:text-5xl my-2"
               >
                 &
               </motion.div>
@@ -89,12 +89,12 @@ function InvitationIntro({ guestName = "Cher invité", onOpen }) {
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ delay: 0.8 }}
-                className="relative font-['Cormorant_Garamond'] text-5xl sm:text-7xl font-semibold text-[#0F4C3A] leading-none"
+                className="relative font-['Cormorant_Garamond'] text-5xl sm:text-7xl font-semibold text-[#713522] leading-none"
               >
-                DORCAS
+                MARIE-ANGE
               </motion.h1>
 
-              {/* DATE */}
+              {/* DATE ET LIEU */}
               <motion.div
                 initial={{ opacity: 0, y: 15 }}
                 animate={{ opacity: 1, y: 0 }}
@@ -102,21 +102,21 @@ function InvitationIntro({ guestName = "Cher invité", onOpen }) {
                 className="mt-7"
               >
                 <div className="flex items-center justify-center gap-3 mb-3">
-                  <div className="w-10 h-px bg-[#C66B4E]" />
-                  <span className="text-[#C66B4E]">✦</span>
-                  <div className="w-10 h-px bg-[#C66B4E]" />
+                  <div className="w-10 h-px bg-[#9A4933]" />
+                  <span className="text-[#9A4933]">✦</span>
+                  <div className="w-10 h-px bg-[#9A4933]" />
                 </div>
 
-                <p className="font-['Poppins'] text-[#0F4C3A] uppercase tracking-[3px] text-[10px] sm:text-xs">
+                <p className="font-['Poppins'] text-[#713522] uppercase tracking-[3px] text-[10px] sm:text-xs">
                   S'unissent ce samedi
                 </p>
 
-                <p className="font-['Cormorant_Garamond'] italic text-[#C66B4E] text-3xl sm:text-4xl mt-2">
-                  14 Novembre 2026
+                <p className="font-['Cormorant_Garamond'] italic text-[#9A4933] text-3xl sm:text-4xl mt-2">
+                  19 Décembre 2026
                 </p>
 
-                <p className="font-['Poppins'] text-[#0F4C3A] uppercase tracking-[3px] text-[10px] sm:text-xs">
-                  <br />A la salle Emmanuel
+                <p className="font-['Poppins'] text-[#713522] uppercase tracking-[3px] text-[10px] sm:text-xs mt-3">
+                  Au Chapiteau LC Jardin du Bonheur
                 </p>
               </motion.div>
 
@@ -128,14 +128,14 @@ function InvitationIntro({ guestName = "Cher invité", onOpen }) {
                 onClick={handleOpen}
                 whileHover={{ scale: 1.04 }}
                 whileTap={{ scale: 0.97 }}
-                className="relative mt-8 inline-flex items-center justify-center gap-3 bg-[#0F4C3A] hover:bg-[#C66B4E] text-[#F5EFE5] px-8 sm:px-10 py-4 rounded-full shadow-lg transition-all duration-300 font-['Poppins'] text-xs sm:text-sm tracking-wider"
+                className="relative mt-8 inline-flex items-center justify-center gap-3 bg-[#713522] hover:bg-[#54291F] text-[#E8B09A] px-8 sm:px-10 py-4 rounded-full shadow-lg transition-all duration-300 font-['Poppins'] text-xs sm:text-sm tracking-wider"
               >
                 <span>Ouvrir mon invitation</span>
                 <span className="text-lg">→</span>
               </motion.button>
 
               {/* ORNEMENT INFÉRIEUR */}
-              <div className="text-[#C66B4E] text-3xl mt-4">
+              <div className="text-[#9A4933] text-3xl mt-5">
                 ❧
               </div>
             </div>

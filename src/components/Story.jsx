@@ -1,5 +1,5 @@
 import { motion } from "framer-motion";
-import img1 from "../assets/img1.jpg";
+import img1 from "../assets/img_3.jpg";
 
 function Story() {
   return (

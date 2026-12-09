@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { useEffect, useState } from "react";
 import { supabase } from "../lib/supabase";
 import invitationImage from "../assets/img_3.jpg";
+import RoseDecoration from "./RoseDecoration";
 
 function InvitationMessage() {
   const [guestName, setGuestName] = useState("");
@@ -105,9 +106,8 @@ function InvitationMessage() {
               font-light
             "
           >
-            Nous avons le plaisir de vous inviter à célébrer avec nous notre union.
-            Votre présence à nos côtés sera un véritable bonheur et contribuera à rendre cette journée inoubliable.
-            Nous serions honorés de vous compter parmi nos invités pour partager ce moment unique de joie et d'amour.
+            C'est avec une immense joie que nous vous annonçons notre union et souhaitons partager avec vous l'un des plus beaux moments de notre vie. Votre présence à nos côtés rendra cette journée encore plus spéciale et restera un précieux souvenir dans nos cœurs.
+            Nous serions ravis de vous accueillir pour célébrer ensemble l'amour, le bonheur et le début de cette merveilleuse aventure à deux. Votre présence sera pour nous le plus beau des cadeaux.
           </p>
 
           <p
@@ -127,6 +127,12 @@ function InvitationMessage() {
 
         </motion.div>
       </div>
+
+      {/* Rose horizontale au bas de la page */}
+      <div className="relative z-10 w-full mt-auto">
+        <RoseDecoration />
+      </div>
+
     </section>
   );
 }

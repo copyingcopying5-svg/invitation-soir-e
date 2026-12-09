@@ -15,6 +15,7 @@ import Addresses from "./components/Addresses";
 import Programme from "./components/Programme";
 import QRCodeSection from "./components/QRCodeSection";
 import ScanGuest from "./components/ScanGuest";
+import Countdown from "./components/Countdown";
 
 function App() {
   // --------------------------------------------------
@@ -135,7 +136,7 @@ function App() {
 
       <audio
         ref={audioRef}
-        src="#"
+        src="./public/music/wedding-music.mp3"
         loop
         preload="auto"
       />
@@ -225,7 +226,7 @@ function App() {
 
             <QRCodeSection />
 
-            <Gallery />
+            <Countdown />
           </main>
         </>
       )}

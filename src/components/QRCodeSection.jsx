@@ -358,6 +358,10 @@ function QRCodeSection() {
         </button>
 
       </div>
+
+      <div className="relative z-10 w-full mt-auto">
+        <RoseDecoration />
+      </div>
     </section>
   );
 }
