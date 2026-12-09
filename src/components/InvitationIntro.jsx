@@ -116,7 +116,7 @@ function InvitationIntro({ guestName = "Cher invité", onOpen }) {
                 </p>
 
                 <p className="font-['Poppins'] text-[#713522] uppercase tracking-[3px] text-[10px] sm:text-xs mt-3">
-                  Au Chapiteau LC Jardin du Bonheur
+                  Au Chapiteau Le Lotus
                 </p>
               </motion.div>
 

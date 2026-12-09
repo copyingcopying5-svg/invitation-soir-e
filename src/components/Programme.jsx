@@ -18,8 +18,8 @@ function Location() {
     },
     {
       type: "Soirée",
-      title: "Chapiteau",
-      address: "Av. Munua, C. Annexe, Ville de Lubumbashi",
+      title: "Chapiteau Le Lotus",
+      address: "Av. Général Muyumba, Q. Golf Kabulameshi C. Annexe, Ville de Lubumbashi. Réf : Kasuk-Près de Kin marché",
       theme: "Terracota",
       mapsUrl:
         "https://www.google.com/maps/search/?api=1&query=2+croisement+avenues+Munua+Dikuku+Golf+Meteo+Faustin+Lubumbashi",
