@@ -1,6 +1,6 @@
 
 import { motion } from "framer-motion";
-import rose from "../assets/roses.png";
+import rose from "../assets/Roses.png";
 
 function RoseDecoration() {
   return (
