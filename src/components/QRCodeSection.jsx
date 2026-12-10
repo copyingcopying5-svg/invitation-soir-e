@@ -137,7 +137,7 @@ function QRCodeSection() {
 
       const nameBox = {
         x: pdfWidth * 0.690,
-        y: pdfHeight * 0.140,
+        y: pdfHeight * 0.125,
         width: pdfWidth * 0.16,
         height: pdfHeight * 0.065,
       };
@@ -180,8 +180,8 @@ function QRCodeSection() {
 
       const qrSize = pdfWidth * 0.095;
 
-      const qrX = pdfWidth * 0.846;
-      const qrY = pdfHeight * 0.725;
+      const qrX = pdfWidth * 0.866;
+      const qrY = pdfHeight * 0.745;
 
       // Petit fond pour couvrir l'ancien QR
       pdf.setFillColor(250, 248, 245);
