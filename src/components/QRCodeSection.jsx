@@ -137,7 +137,7 @@ function QRCodeSection() {
 
       const nameBox = {
         x: pdfWidth * 0.690,
-        y: pdfHeight * 0.125,
+        y: pdfHeight * 0.110,
         width: pdfWidth * 0.16,
         height: pdfHeight * 0.065,
       };
