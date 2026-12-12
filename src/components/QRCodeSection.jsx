@@ -16,7 +16,6 @@ function QRCodeSection() {
   useEffect(() => {
     const loadGuest = async () => {
       try {
-        // Récupère ?guest=UUID
         const params = new URLSearchParams(window.location.search);
         const guestId = params.get("guest");
 
@@ -28,7 +27,6 @@ function QRCodeSection() {
           return;
         }
 
-        // Recherche de l'invité dans Supabase
         const { data, error } = await supabase
           .from("guests")
           .select("guest_id, nom, table")
@@ -71,15 +69,7 @@ function QRCodeSection() {
     try {
       setGeneratingPdf(true);
 
-      // --------------------------------------------------
-      // URL QUI SERA ENCODÉE DANS LE QR CODE
-      // --------------------------------------------------
-
       const scanUrl = `${window.location.origin}/?scan=${guest.guest_id}`;
-
-      // --------------------------------------------------
-      // GÉNÉRATION DU QR CODE
-      // --------------------------------------------------
 
       const qrDataUrl = await QRCode.toDataURL(scanUrl, {
         width: 800,
@@ -87,12 +77,7 @@ function QRCodeSection() {
         errorCorrectionLevel: "H",
       });
 
-      // --------------------------------------------------
-      // CHARGEMENT DE L'IMAGE COMPLÈTE DE L'INVITATION
-      // --------------------------------------------------
-
       const invitationImage = new Image();
-
       invitationImage.src = invitationModel;
 
       await new Promise((resolve, reject) => {
@@ -100,27 +85,17 @@ function QRCodeSection() {
         invitationImage.onerror = reject;
       });
 
-      // --------------------------------------------------
-      // DIMENSIONS DU PDF
-      // --------------------------------------------------
-
       const imageWidth = invitationImage.naturalWidth;
       const imageHeight = invitationImage.naturalHeight;
 
       const pdfWidth = 297;
-
-      const pdfHeight =
-        (imageHeight / imageWidth) * pdfWidth;
+      const pdfHeight = (imageHeight / imageWidth) * pdfWidth;
 
       const pdf = new jsPDF({
         orientation: "landscape",
         unit: "mm",
         format: [pdfWidth, pdfHeight],
       });
-
-      // --------------------------------------------------
-      // IMAGE COMPLÈTE EN FOND
-      // --------------------------------------------------
 
       pdf.addImage(
         invitationImage,
@@ -131,10 +106,6 @@ function QRCodeSection() {
         pdfHeight
       );
 
-      // --------------------------------------------------
-      // POSITION DU NOM DE L'INVITÉ
-      // --------------------------------------------------
-
       const nameBox = {
         x: pdfWidth * 0.690,
         y: pdfHeight * 0.110,
@@ -142,8 +113,6 @@ function QRCodeSection() {
         height: pdfHeight * 0.065,
       };
 
-      // Fond discret pour masquer
-      // "Mr/Mme/Couple"
       pdf.setFillColor(250, 248, 245);
 
       pdf.roundedRect(
@@ -155,10 +124,6 @@ function QRCodeSection() {
         2,
         "F"
       );
-
-      // --------------------------------------------------
-      // NOM DE L'INVITÉ
-      // --------------------------------------------------
 
       pdf.setTextColor(50, 50, 50);
       pdf.setFont("times", "bold");
@@ -174,16 +139,10 @@ function QRCodeSection() {
         }
       );
 
-      // --------------------------------------------------
-      // QR CODE
-      // --------------------------------------------------
-
       const qrSize = pdfWidth * 0.095;
-
       const qrX = pdfWidth * 0.866;
       const qrY = pdfHeight * 0.745;
 
-      // Petit fond pour couvrir l'ancien QR
       pdf.setFillColor(250, 248, 245);
 
       pdf.roundedRect(
@@ -196,7 +155,6 @@ function QRCodeSection() {
         "F"
       );
 
-      // Nouveau QR personnalisé
       pdf.addImage(
         qrDataUrl,
         "PNG",
@@ -205,10 +163,6 @@ function QRCodeSection() {
         qrSize,
         qrSize
       );
-
-      // --------------------------------------------------
-      // NOM DU FICHIER
-      // --------------------------------------------------
 
       const safeName = guest.nom
         .normalize("NFD")
@@ -238,7 +192,7 @@ function QRCodeSection() {
     return (
       <section
         id="qr-code"
-        className="min-h-[60vh] flex items-center justify-center bg-[#FAF8F5] px-6"
+        className="min-h-[60vh] flex items-center justify-center bg-white px-6"
       >
         <p className="text-gray-500">
           Chargement de votre invitation...
@@ -255,12 +209,19 @@ function QRCodeSection() {
     return (
       <section
         id="qr-code"
-        className="min-h-[60vh] flex items-center justify-center bg-[#FAF8F5] px-6"
+        className="min-h-[60vh] flex items-center justify-center bg-white px-6"
       >
         <div className="text-center max-w-md">
-          <h2 className="text-3xl font-serif text-gray-800 mb-4">
+
+          <div className="w-16 h-16 rounded-full bg-[#D4AF37]/10 flex items-center justify-center mx-auto mb-6">
+            <span className="text-[#B8962E] text-3xl">✦</span>
+          </div>
+
+          <h2 className="text-3xl font-serif text-[#171717] mb-4">
             Invitation introuvable
           </h2>
+
+          <div className="w-16 h-px bg-[#D4AF37] mx-auto mb-6" />
 
           <p className="text-gray-500">
             {errorMessage}
@@ -277,32 +238,42 @@ function QRCodeSection() {
   return (
     <section
       id="qr-code"
-      className="bg-[#FAF8F5] px-6 py-20 md:py-28"
+      className="bg-white px-6 py-20 md:py-28"
     >
       <div className="max-w-xl mx-auto text-center">
 
         {/* TITRE */}
 
-        <h2 className="text-4xl md:text-5xl font-serif text-gray-800 mb-4">
+        <p className="text-[#B8962E] uppercase tracking-[4px] text-xs sm:text-sm mb-4">
+          Votre accès à la célébration
+        </p>
+
+        <h2 className="text-4xl md:text-5xl font-serif font-semibold text-[#171717] mb-5">
           Votre invitation
         </h2>
 
-        <div className="w-24 h-[1px] bg-[#A38D87] mx-auto mb-8" />
+        <div className="flex justify-center items-center gap-3 mb-8">
+          <div className="w-12 h-px bg-[#D4AF37]" />
+          <span className="text-[#D4AF37]">✦</span>
+          <div className="w-12 h-px bg-[#D4AF37]" />
+        </div>
 
         {/* MESSAGE */}
 
-        <p className="text-gray-600 mb-8">
+        <p className="text-gray-600 mb-8 leading-7">
           Bienvenue{" "}
-          <span className="font-semibold text-gray-800">
+          <span className="font-semibold text-[#B8962E]">
             {guest.nom}
           </span>
           .
+          <br />
+          Nous sommes heureux de vous compter parmi nos invités.
         </p>
 
         {/* QR CODE */}
 
         <div className="flex justify-center mb-6">
-          <div className="bg-white p-5 rounded-2xl shadow-[0_10px_40px_rgba(0,0,0,0.08)]">
+          <div className="bg-white p-5 rounded-2xl border border-[#D4AF37]/30 shadow-[0_10px_40px_rgba(0,0,0,0.07)]">
 
             <QRCodeCanvas
               value={`${window.location.origin}/?scan=${guest.guest_id}`}
@@ -316,9 +287,10 @@ function QRCodeSection() {
 
         {/* INFORMATIONS */}
 
-        <div className="mb-8">
-          <p className="text-xs text-gray-400 mt-5">
-            Ce QR est à présenter au service du protocole avant d'accéder à la salle
+        <div className="mb-8 max-w-sm mx-auto">
+          <p className="text-xs text-gray-500 leading-6">
+            Ce QR code est à présenter au service du protocole
+            avant d'accéder à la salle.
           </p>
         </div>
 
@@ -335,25 +307,25 @@ function QRCodeSection() {
             px-7
             py-4
             rounded-full
-            bg-[#8F7771]
+            bg-[#171717]
             text-white
             font-medium
             shadow-lg
-            transition
+            transition-all
             duration-300
-            hover:bg-[#735E59]
+            hover:bg-[#D4AF37]
+            hover:text-[#171717]
             hover:scale-[1.02]
             disabled:opacity-60
             disabled:cursor-not-allowed
           "
         >
           {generatingPdf ? (
-            <>
-              Génération du PDF...
-            </>
+            <>Génération du PDF...</>
           ) : (
             <>
               Télécharger mon invitation PDF
+              <span className="text-[#D4AF37]">↓</span>
             </>
           )}
         </button>

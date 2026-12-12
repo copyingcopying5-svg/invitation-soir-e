@@ -34,11 +34,11 @@ function InvitationMessage() {
   return (
     <section
       id="invitation"
-      className="bg-[#FAF8F5] px-6 py-20 md:py-28"
+      className="bg-white px-6 py-20 md:py-28"
     >
       <div className="max-w-5xl mx-auto">
 
-        {/* Image */}
+        {/* IMAGE */}
         <motion.div
           initial={{ opacity: 0, y: 40 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -53,12 +53,13 @@ function InvitationMessage() {
               h-auto
               rounded-[24px]
               object-cover
+              border border-[#D4AF37]/20
               shadow-[0_15px_50px_rgba(0,0,0,0.08)]
             "
           />
         </motion.div>
 
-        {/* Texte */}
+        {/* TEXTE */}
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -67,16 +68,17 @@ function InvitationMessage() {
           className="max-w-3xl mx-auto text-center mt-14 md:mt-20"
         >
 
-          {/* Nom de l'invité */}
+          {/* NOM DE L'INVITÉ */}
           {guestName && (
             <div className="mb-10">
+
               <p className="
                 font-['Poppins']
                 text-[13px]
                 md:text-[15px]
                 tracking-[0.2em]
                 uppercase
-                text-[#A38D87]
+                text-[#B8962E]
                 mb-3
               ">
                 Vous êtes invité(e)
@@ -87,22 +89,28 @@ function InvitationMessage() {
                 text-[28px]
                 md:text-[38px]
                 font-semibold
-                text-[#8F7771]
+                text-[#171717]
               ">
                 {guestName}
               </h3>
 
-              <div className="w-16 h-[1px] bg-[#A38D87] mx-auto mt-5" />
+              <div className="flex justify-center items-center gap-3 mt-5">
+                <div className="w-12 h-px bg-[#D4AF37]" />
+                <span className="text-[#D4AF37]">✦</span>
+                <div className="w-12 h-px bg-[#D4AF37]" />
+              </div>
+
             </div>
           )}
 
+          {/* MESSAGE PRINCIPAL */}
           <p
             className="
               font-['Poppins']
               text-[16px]
               md:text-[18px]
               leading-[2]
-              text-[#777]
+              text-[#555555]
               font-light
             "
           >
@@ -110,13 +118,14 @@ function InvitationMessage() {
             Nous serions ravis de vous accueillir pour célébrer ensemble l'amour, le bonheur et le début de cette merveilleuse aventure à deux. Votre présence sera pour nous le plus beau des cadeaux.
           </p>
 
+          {/* MESSAGE FINAL */}
           <p
             className="
               font-['Poppins']
               text-[16px]
               md:text-[18px]
               leading-[2]
-              text-[#777]
+              text-[#555555]
               font-light
               mt-6
             "
@@ -125,10 +134,17 @@ function InvitationMessage() {
             d'amour et de célébration.
           </p>
 
+          {/* PETITE SIGNATURE DORÉE */}
+          <div className="mt-10 flex justify-center items-center gap-3">
+            <div className="w-10 h-px bg-[#D4AF37]" />
+            <span className="text-[#B8962E] text-xl">✦</span>
+            <div className="w-10 h-px bg-[#D4AF37]" />
+          </div>
+
         </motion.div>
       </div>
 
-      {/* Rose horizontale au bas de la page */}
+      {/* ROSE HORIZONTALE AU BAS DE LA PAGE */}
       <div className="relative z-10 w-full mt-auto">
         <RoseDecoration />
       </div>
