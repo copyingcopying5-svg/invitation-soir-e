@@ -161,7 +161,7 @@ function Location() {
             className="overflow-hidden rounded-3xl border border-[#D4AF37]/30 shadow-[0_10px_40px_rgba(0,0,0,0.07)]"
           >
             <iframe
-              src="https://www.google.com/maps?q=-11.675517,27.4792476&output=embed"
+              src="https://www.google.com/maps?q=-11.664937287428435,27.442244595770685&output=embed"
               title="Lieu de la réception"
               width="100%"
               height="450"
@@ -175,7 +175,7 @@ function Location() {
           {/* BOUTON GOOGLE MAPS */}
           <div className="text-center mt-7">
             <a
-              href="https://www.google.com/maps/search/?api=1&query=-11.640610964056501,27.422246124257697"
+              href="https://www.google.com/maps/search/?api=1&query=-11.664937287428435,27.442244595770685"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 bg-[#171717] hover:bg-[#D4AF37] text-white hover:text-[#171717] px-8 py-4 rounded-full transition-all duration-300 text-sm shadow-md"
