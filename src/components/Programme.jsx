@@ -9,6 +9,7 @@ function Location() {
   const locations = [
     {
       type: "Mariage religieux",
+      time : "12H30",
       title: "Centre Missionnaire Philadelphie Plateau Karavia",
       address: "23, Av. Pondamali, Q. Mukunto, C. Annexe, Ville de Lubumbashi",
       mapsUrl:
@@ -16,6 +17,7 @@ function Location() {
     },
     {
       type: "Soirée",
+      time : "18H00",
       title: "Chapiteau Le Lotus",
       address:
         "Av. Général Muyumba, Q. Golf Kabulameshi C. Annexe, Ville de Lubumbashi. Réf : Kasuk-Près de Kin marché",
@@ -87,6 +89,10 @@ function Location() {
 
                 <p className="text-[#B8962E] uppercase tracking-[3px] text-xs text-center mb-3">
                   {location.type}
+                </p>
+
+                <p className="text-[#B8962E] uppercase tracking-[3px] text-xs text-center mb-3">
+                  {location.time}
                 </p>
 
                 <h3 className="font-['Cormorant_Garamond'] text-3xl sm:text-4xl font-semibold text-[#171717] text-center mb-5">
