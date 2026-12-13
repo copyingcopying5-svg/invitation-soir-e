@@ -44,11 +44,6 @@ function Navigation() {
       icon: <FaGlassCheers />,
     },
     {
-      label: "Dress Code",
-      target: "dress-code",
-      icon: <FaTshirt />,
-    },
-    {
       label: "Mon invitation",
       target: "qr-code",
       icon: <FaQrcode />,

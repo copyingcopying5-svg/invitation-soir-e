@@ -20,7 +20,7 @@ function Location() {
       time : "18H00",
       title: "Chapiteau Le Lotus",
       address:
-        "Av. Général Muyumba, Q. Golf Kabulameshi C. Annexe, Ville de Lubumbashi. Réf : Kasuk-Près de Kin marché",
+        "Av. Général Muyumba, Q. Golf Kabulameshi C. Annexe, Ville de Lubumbashi. Réf : Kasuku-Près de Kin marché",
       theme: "Gala (Chic et élégant)",
       mapsUrl:
         "https://www.google.com/maps/search/?api=1&query=2+croisement+avenues+Munua+Dikuku+Golf+Meteo+Faustin+Lubumbashi",
@@ -280,35 +280,6 @@ function Location() {
               })}
             </div>
           </div>
-
-          {/* THÈME */}
-          <motion.div
-            initial={{ opacity: 0, scale: 0.95 }}
-            whileInView={{ opacity: 1, scale: 1 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.6 }}
-            className="mt-20 rounded-3xl bg-white border border-[#D4AF37]/30 p-10 sm:p-14 text-center shadow-[0_8px_35px_rgba(0,0,0,0.05)]"
-          >
-            <div id="dress-code" className="w-14 h-14 rounded-full bg-[#D4AF37]/10 flex items-center justify-center mx-auto mb-5">
-              <span className="text-[#B8962E] text-2xl">✦</span>
-            </div>
-
-            <p className="text-[#B8962E] uppercase tracking-[4px] text-xs sm:text-sm mb-4">
-              Dress code
-            </p>
-
-            <h3 className="font-['Cormorant_Garamond'] text-4xl sm:text-5xl md:text-6xl italic font-semibold text-[#171717]">
-              Noir et doré
-            </h3>
-
-            <div className="flex justify-center gap-3 mt-7">
-              <div className="w-8 h-8 rounded-full bg-[#000000]" />
-              <div className="w-8 h-8 rounded-full bg-[#D4AF37]" />
-              <div className="w-8 h-8 rounded-full bg-[#C5A028]" />
-              <div className="w-8 h-8 rounded-full bg-[#996515] border border-gray-200" />
-            </div>
-
-          </motion.div>
 
           <div className="relative z-10 w-full mt-auto">
             <RoseDecoration />
